@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jasee.buy | Premium Multi-Vendor Marketplace</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Explore Jasee.buy - The ultimate multi-vendor e-commerce destination for premium products, global brands, and amazing deals." />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#00c853',
+              light: '#5efc82',
+              dark: '#009624'
+            },
+            secondary: {
+              DEFAULT: '#2962ff',
+              light: '#768fff',
+              dark: '#0039cb'
+            },
+            accent: {
+              DEFAULT: '#ffab00',
+              light: '#ffdd4b',
+              dark: '#c67c00'
+            },
+            dark: '#121212',
+            card: '#1e1e1e',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+          },
+          animation: {
+            'glow': 'glow 2s ease-in-out infinite alternate',
+            'bounce-subtle': 'bounce-subtle 3s ease-in-out infinite',
+          },
+          keyframes: {
+            glow: {
+              '0%': { boxShadow: '0 0 5px rgba(0, 200, 83, 0.2)' },
+              '100%': { boxShadow: '0 0 20px rgba(0, 200, 83, 0.6)' },
+            },
+            'bounce-subtle': {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans selection:bg-primary/30">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>

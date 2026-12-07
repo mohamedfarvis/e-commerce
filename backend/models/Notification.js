@@ -1,0 +1,32 @@
+const mongoose = require('mongoose');
+
+const notificationSchema = mongoose.Schema({
+    user: {
+        type: mongoose.Schema.Types.ObjectId,
+        required: true,
+        ref: 'User'
+    },
+    title: {
+        type: String,
+        required: true
+    },
+    message: {
+        type: String,
+        required: true
+    },
+    type: {
+        type: String,
+        enum: ['order', 'payment', 'system', 'promotion'],
+        default: 'system'
+    },
+    isRead: {
+        type: Boolean,
+        default: false
+    }
+}, {
+    timestamps: true
+});
+
+const Notification = mongoose.model('Notification', notificationSchema);
+
+module.exports = Notification;
